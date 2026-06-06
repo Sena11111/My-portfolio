@@ -1,0 +1,119 @@
+@import url('https://fonts.googleapis.com/css2?family=Cantarell:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+body{
+    font-family: "Cantarell", sans-serif;
+
+    background-color: rgb(91, 202, 230);
+    color: rgb(94, 221, 221);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 100vh;
+    margin: 0;
+}
+
+.game-container {
+    background-color: rgb(100, 166, 223);
+
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.5);
+
+    width: 90%;
+    max-width: 650px;
+    text-align: center;
+
+    transition: transform 0.5s ease-in-out, box-shadow 0.5s ease-in-out;
+}
+
+h1 {
+    margin-top: 0;
+    color: rgb(38, 38, 226);
+    font-weight: 700;
+}
+
+.score {
+    display: flex;
+    justify-content: space-around;
+    font-size: 1.3em;
+    font-weight: 300;
+}
+
+.result p {
+     font-size: 1.8em;
+     font-weight: 400;
+     height: 40px;
+     color: rgb(43, 118, 204);
+}
+
+.options button {
+    background: #378ec0;
+    border: none;
+    padding: 15px 30px 15px 30px;
+    margin: 0 10px 0 10px;
+    font-size: 1.1em;
+    font-weight: 600;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    border-bottom: 4px;
+}
+
+.options button:hover{
+    background-color: #307aa8;
+    transform: translateY(-5px);
+}
+
+.options button:active{
+    transform: translateY(-4px);
+}
+
+.options button:disabled{
+    background-color: #1972a8;
+    border-color: #0a5c8f;
+    cursor: not-allowed;
+    transform: translateY(0);
+}
+
+@keyframes shake-hand {
+    from{
+        transform: rotate(15deg);
+    }
+    to{
+        transform: rotate(-15deg);
+    }
+}
+
+.player-wins-transform{
+    transform: scale(1.03) rotate(1deg);
+    box-shadow: 0 0 40px rgba(79, 124, 248, 0.5);
+}
+
+.score-updated{
+    transform: scale(1.6) rotate(10deg);
+    color: rgba(79, 124, 248, 0.5);
+}
+
+.home-btn {
+    position: absolute;
+
+    left: 2vmin;
+    top: 2vmin;
+
+    background: rgba(255, 255, 255, 0.08);
+    color: white;
+    padding: 1vmin 1.5vmin;
+
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    z-index: 9999;
+    border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+home-btn:hover {
+    background: rgba(255, 255, 255, 0.15);
+    border-color: rgba(255, 255, 255, 0.1);
+}
